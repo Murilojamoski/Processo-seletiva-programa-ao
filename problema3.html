@@ -1,0 +1,25 @@
+<script>
+    const array1 = [1,2,3]
+    const array2 = ["a","b","c","d","g"]
+
+    function mesclar(a1, a2){
+        let maiorArray = a1.length > a2.length? a1:a2
+        let menorArray = a2.length > a1.length? a1:a2
+       
+        let arrayMesclado = []
+        for(let i = 0; i < maiorArray.length; i++){
+            if(maiorArray === a1){
+                if(a2[i] !== undefined) arrayMesclado.push(a2[i])
+                if(a1[i] !== undefined) arrayMesclado.push(a1[i])
+            }
+            if(menorArray === a1){ 
+                if(a1[i] !== undefined) arrayMesclado.push(a1[i])
+                if(a2[i] !== undefined) arrayMesclado.push(a2[i])
+            }
+            
+        }
+
+        alert(arrayMesclado)
+    }
+    mesclar(array1,array2)
+</script>

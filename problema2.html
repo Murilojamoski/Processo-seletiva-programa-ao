@@ -1,0 +1,27 @@
+<script>
+    const senhaUser = "aaaaaaaa3@A"
+
+
+    function validar(senha){
+        const senhaArray = Array.from(senha)
+
+        if(senha.length < 8) return false
+        if(senha.toLowerCase() == senha) return false 
+        if(senha.toUpperCase() == senha) return false
+        if(
+            (senha.includes("1") || senha.includes("2") || senha.includes("3") || senha.includes("4") || senha.includes("5") || senha.includes("6") || senha.includes("7") || senha.includes("8") || senha.includes("9") || senha.includes("0")) && 
+            (senha.includes("@") || senha.includes("#") || senha.includes("$") || senha.includes("!") || senha.includes("%") || senha.includes("&") || senha.includes("+") || senha.includes("_") || senha.includes("*") || senha.includes("-"))
+        )
+        {
+            return true
+        }
+        else{
+            return false
+        }
+
+
+    }
+    console.log(validar(senhaUser))
+
+
+</script>

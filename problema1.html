@@ -1,0 +1,17 @@
+<script>
+const notas = [10,10,10]
+const pesos = [7,2,1]
+
+function media(notas,pesos){
+    let arrayfinal = []
+    let ponderada = 0
+    if(notas.length !== pesos.length) return 
+    for(let i = 0; i < pesos.length; i++){
+        ponderada += (notas[i] * pesos[i]) / 10 
+    }
+    alert(ponderada)
+
+}
+
+media(notas, pesos)
+</script>
